@@ -66,7 +66,19 @@
       ]
     },
     "cell.marlene_first_interaction": {
-      "lines": []
+      "lines": [
+        {
+          "text": "Este texto será removido",
+          "character": "jailer",
+          "moods": [
+            {
+              "character": "jailer",
+              "mood": "talking"
+            }
+          ],
+          "type": "dialogue"
+        }
+      ]
     },
     "cell.daily_challenge": {
       "lines": []
