@@ -42,7 +42,7 @@
           {
             "id": "2",
             "text": "Teste 2",
-            "translation": ""
+            "translation": "Teste"
           }
         ],
         "steps": {}
@@ -51,7 +51,19 @@
   },
   "dialogues": {
     "cell.welcome": {
-      "lines": []
+      "lines": [
+        {
+          "text": "Este texto será removido.",
+          "character": "player",
+          "moods": [
+            {
+              "character": "player",
+              "mood": "neutral"
+            }
+          ],
+          "type": "dialogue"
+        }
+      ]
     },
     "cell.marlene_first_interaction": {
       "lines": []
