@@ -81,31 +81,132 @@
       ]
     },
     "cell.daily_challenge": {
-      "lines": []
+      "lines": [
+        {
+          "text": "Este texto será removido",
+          "character": "player",
+          "moods": [
+            {
+              "character": "player",
+              "mood": "neutral"
+            }
+          ],
+          "type": "alternatives",
+          "alternatives": [
+            {
+              "id": "dream",
+              "text": "Dormir e Sonhar"
+            },
+            {
+              "id": "other",
+              "text": "Outra opção"
+            },
+            {
+              "id": "8b0b8709-82c8-4135-b9d6-8fce82e395be",
+              "text": ""
+            }
+          ]
+        }
+      ]
     },
     "cell.desk_interaction": {
-      "lines": []
+      "lines": [
+        {
+          "text": "No interactions",
+          "character": "player",
+          "moods": [],
+          "type": "dialogue"
+        }
+      ]
     },
     "cell.desk_blocked": {
-      "lines": []
+      "lines": [
+        {
+          "text": "No interactions",
+          "character": "player",
+          "moods": [
+            {
+              "character": "player",
+              "mood": "neutral"
+            }
+          ],
+          "type": "dialogue"
+        }
+      ]
     },
     "cell.food_interaction": {
-      "lines": []
+      "lines": [
+        {
+          "text": "No interactions",
+          "character": "player",
+          "moods": [],
+          "type": "dialogue"
+        }
+      ]
     },
     "cell.food_blocked": {
-      "lines": []
+      "lines": [
+        {
+          "text": "No interactions",
+          "character": "player",
+          "moods": [],
+          "type": "dialogue"
+        }
+      ]
     },
     "cell.rat_interaction": {
-      "lines": []
+      "lines": [
+        {
+          "text": "No interactions",
+          "character": "player",
+          "moods": [],
+          "type": "dialogue"
+        }
+      ]
     },
     "cell.rat_blocked": {
-      "lines": []
+      "lines": [
+        {
+          "text": "No interactions",
+          "character": "player",
+          "moods": [],
+          "type": "dialogue"
+        }
+      ]
     },
     "cell.bed_interaction": {
-      "lines": []
+      "lines": [
+        {
+          "text": "Este texto será removido:",
+          "character": "player",
+          "moods": [],
+          "type": "alternatives",
+          "alternatives": [
+            {
+              "id": "dream",
+              "text": "Dormir e Sonhar"
+            },
+            {
+              "id": "other",
+              "text": "Outra opção"
+            },
+            {
+              "id": "9e1fadf1-2e48-410d-92a4-4697aa176e58",
+              "text": ""
+            }
+          ]
+        }
+      ]
     },
     "cell.bed_blocked": {
-      "lines": []
+      "lines": [
+        {
+          "text": "Opção bloqueada",
+          "character": "player",
+          "moods": [],
+          "type": "dialogue"
+        }
+      ]
     },
     "dream.introduction": {
       "lines": []
