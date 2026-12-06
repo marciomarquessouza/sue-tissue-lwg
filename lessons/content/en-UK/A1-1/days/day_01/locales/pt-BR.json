@@ -1,6 +1,6 @@
 {
   "lesson": {
-    "title": "Verbo To Be",
+    "title": "Greetings",
     "entries": {
       "1": {
         "concept": "",
@@ -21,12 +21,27 @@
         ],
         "steps": {
           "introduction": {
-            "text": "Teste",
-            "instruction": "Teste",
+            "text": "Teste Text",
+            "instruction": "Teste Instruction",
             "meanings": [
               "Teste"
             ],
             "gender": "Teste"
+          },
+          "listening": {
+            "text": "Teste Text Listening",
+            "instruction": "Teste Instruction Listening",
+            "meanings": []
+          },
+          "pronunciation": {
+            "text": "Teste Text Pronunciation",
+            "instruction": "Teste Text Instruction",
+            "meanings": []
+          },
+          "writing": {
+            "text": "Teste Text Writing",
+            "instruction": "Teste Instruciton Writing",
+            "meanings": []
           }
         }
       },
@@ -45,7 +60,27 @@
             "translation": "Teste"
           }
         ],
-        "steps": {}
+        "steps": {
+          "introduction": {
+            "text": "Text Introduction",
+            "instruction": "Text Introduction",
+            "meanings": []
+          },
+          "listening": {
+            "text": "Text Listening",
+            "instruction": "Instruction Listening",
+            "meanings": []
+          }
+        }
+      },
+      "3": {
+        "steps": {
+          "writing": {
+            "text": "Test Introduction",
+            "instruction": "Test Introduction",
+            "meanings": []
+          }
+        }
       }
     }
   },
@@ -189,10 +224,6 @@
             {
               "id": "other",
               "text": "Outra opção"
-            },
-            {
-              "id": "9e1fadf1-2e48-410d-92a4-4697aa176e58",
-              "text": ""
             }
           ]
         }
@@ -209,19 +240,54 @@
       ]
     },
     "dream.introduction": {
-      "lines": []
+      "lines": [
+        {
+          "text": "Texto para ser removido",
+          "character": "player",
+          "moods": [],
+          "type": "dialogue"
+        }
+      ]
     },
     "dream.lesson_preparation": {
-      "lines": []
+      "lines": [
+        {
+          "text": "Texto para ser removido",
+          "character": "player",
+          "moods": [],
+          "type": "dialogue"
+        }
+      ]
     },
     "dream.lesson_begin": {
-      "lines": []
+      "lines": [
+        {
+          "text": "Texto para ser removido",
+          "character": "tutor",
+          "moods": [],
+          "type": "dialogue"
+        }
+      ]
     },
     "dream.lesson_finish": {
-      "lines": []
+      "lines": [
+        {
+          "text": "Texto para ser removido",
+          "character": "tutor",
+          "moods": [],
+          "type": "dialogue"
+        }
+      ]
     },
     "dream.review_intro": {
-      "lines": []
+      "lines": [
+        {
+          "text": "Texto para ser removido",
+          "character": "player",
+          "moods": [],
+          "type": "dialogue"
+        }
+      ]
     },
     "train.introduction": {
       "lines": []
