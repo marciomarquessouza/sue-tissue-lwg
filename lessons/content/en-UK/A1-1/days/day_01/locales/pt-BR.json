@@ -70,6 +70,16 @@
             "text": "Text Listening",
             "instruction": "Instruction Listening",
             "meanings": []
+          },
+          "pronunciation": {
+            "text": "Teste Pronunciation",
+            "instruction": "Teste Instruction",
+            "meanings": []
+          },
+          "writing": {
+            "text": "Text Writing",
+            "instruction": "Instruction Writing",
+            "meanings": []
           }
         }
       },
@@ -78,6 +88,21 @@
           "writing": {
             "text": "Test Introduction",
             "instruction": "Test Introduction",
+            "meanings": []
+          },
+          "introduction": {
+            "text": "Text Introduction",
+            "instruction": "Instruction Introduction",
+            "meanings": []
+          },
+          "listening": {
+            "text": "Text",
+            "instruction": "Instruction",
+            "meanings": []
+          },
+          "pronunciation": {
+            "text": "Text Pronuncation",
+            "instruction": "Instruction Pronunciation",
             "meanings": []
           }
         }
@@ -283,7 +308,7 @@
       "lines": [
         {
           "text": "Texto para ser removido",
-          "character": "player",
+          "character": "guardian",
           "moods": [],
           "type": "dialogue"
         }
