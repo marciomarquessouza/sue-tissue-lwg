@@ -80,8 +80,10 @@ export type LessonChallengeLimits = z.infer<typeof LessonChallengeLimitsSchema>;
  */
 
 export const LessonDefinitionEntrySchema = z.object({
-  sequence: z.number().int().nonnegative(),
+  id: z.string().min(1),
   target: z.string().min(1),
+  sequence: z.number().int().nonnegative(),
+  audio: z.string().optional(),
   type: LessonEntryTypeSchema.optional(),
   enabledSteps: LessonEnabledStepsSchema.optional(),
 });
