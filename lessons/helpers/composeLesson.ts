@@ -32,7 +32,7 @@ export function composeLesson({
         target: entry.target,
         type: entry.type,
         enabledSteps: entry.enabledSteps,
-        audio: entry.audio,
+        audio: `/${entry.audio}`,
         reference: localizedEntry.reference,
         concept: localizedEntry.concept,
         description: localizedEntry.description,
