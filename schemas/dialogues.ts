@@ -80,7 +80,7 @@ export type Alternative = z.infer<typeof AlternativeSchema>;
 
 export const BaseLineSchema = z.object({
   text: z.string(),
-  character: CharacterSchema,
+  character: CharacterSchema.optional(),
   moods: z.array(characterMoodSchema).optional(),
 });
 

@@ -19,7 +19,7 @@ What is your name?
 
 - Very well. Let's continue. #character:jailer
 
-#type:alternatives #character:jailer
+#character:jailer
 How many days have you been here?
 
 * [Two days.]

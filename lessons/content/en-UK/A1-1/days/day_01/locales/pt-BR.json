@@ -237,7 +237,7 @@
     "cell.bed_interaction": {
       "lines": [
         {
-          "text": "Este texto será removido:",
+          "text": "O que devemos fazer agora?",
           "character": "player",
           "moods": [],
           "type": "alternatives",
