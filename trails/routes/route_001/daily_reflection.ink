@@ -2,8 +2,10 @@
 Once upon a time...
 I woke up in a dark room.
 
-You are finally awake. #character:jailer
-I have a few questions for you. #character:jailer
+#character:jailer #mood:jailer:neutral #mood:player:neutral
+You are finally awake.
+#character:jailer
+I have a few questions for you. 
 
 #type:alternatives #character:jailer
 What is your name?
