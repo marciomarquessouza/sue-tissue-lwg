@@ -1,38 +1,30 @@
+// Simple branching scene in ink
+VAR has_key = false
+
+-> start
+
+=== start ===
 #character:player
-Once upon a time...
-I woke up in a dark room.
+You stand in front of a locked iron door.
+{ has_key:
+    * [Unlock the door] -> open_door
+- else:
+    * [Search the coat rack] -> search_rack
+    * [Knock loudly] -> knock
+}
 
-#character:jailer #mood:jailer:neutral #mood:player:neutral
-You are finally awake.
-#character:jailer
-I have a few questions for you. 
+=== search_rack ===
+~ has_key = true
+#character:player
+You find a brass key tucked inside a sleeve. # SOUND: key_jingle
+-> start
 
-#type:alternatives #character:jailer
-What is your name?
+=== knock ===
+#character:player
+Nothing answers except a faint draft.
+-> start
 
-* [My name is John.]
-    Nice to meet you, John. #character:jailer
-
-* [My name is Peter.]
-    Nice to meet you, Peter. #character:jailer
-
-* [I don't remember.]
-    That is unfortunate. #character:jailer
-
-- Very well. Let's continue. #character:jailer
-
-#character:jailer
-How many days have you been here?
-
-* [Two days.]
-    Incorrect. #character:jailer
-
-* [Four days.]
-    That is correct. #character:jailer
-
-* [I don't know.]
-    You should pay more attention. #character:jailer
-
-- I am alone again. #character:player
-
+=== open_door ===
+#character:player
+The lock clicks open. Beyond it, warm light spills down a staircase.
 -> END
