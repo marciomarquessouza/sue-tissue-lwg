@@ -1,14 +1,26 @@
 import { z } from "zod";
 
-export const DEFAULT_PLAYER_LANGUAGE = "en-UK";
-
-export const DEFAULT_LESSON_LANGUAGE = "de-DE";
-
 export const SUPPORTED_LANGUAGES = ["de-DE", "en-UK", "pt-BR"] as const;
 
 export const languageSchema = z.enum(SUPPORTED_LANGUAGES, "Invalid Language");
 
 export type Language = z.infer<typeof languageSchema>;
+
+export const PLAYER_LANGUAGES = ["en-UK", "pt-BR"] as const;
+
+export const PlayerLanguageSchema = z.enum(PLAYER_LANGUAGES);
+
+export type PlayerLanguage = z.infer<typeof PlayerLanguageSchema>;
+
+export const DEFAULT_PLAYER_LANGUAGE: PlayerLanguage = "en-UK";
+
+export const LESSON_LANGUAGES = ["de-DE", "en-UK"] as const;
+
+export const LessonLanguageSchema = z.enum(LESSON_LANGUAGES);
+
+export type LessonLanguage = z.infer<typeof LessonLanguageSchema>;
+
+export const DEFAULT_LESSON_LANGUAGE: LessonLanguage = "de-DE";
 
 export type LanguageTarget = "lesson" | "player";
 

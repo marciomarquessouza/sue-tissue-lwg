@@ -4,6 +4,11 @@ import { languageSchema } from "./language";
 import { levelSchema } from "./level";
 import { LessonLocaleSchema } from "./lesson";
 
+/**
+ * NOTE: This schema is more closely related to locales associated with the lesson (lesson locales).
+ * For locales related to translation, check the "language" schema.
+ */
+
 export const stepTypesSchema = z.enum([
   "introduction",
   "listening",
