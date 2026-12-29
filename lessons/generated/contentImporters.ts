@@ -6,6 +6,13 @@ import { ContentImporters } from "@/server/types";
 const generatedContentImporters = {
   "en-UK": {
     "A1-1": {
+      "day_02": {
+        "dialogues": () => import("../content/en-UK/A1-1/days/day_02/dialogues.json"),
+        "lesson": () => import("../content/en-UK/A1-1/days/day_02/lesson.json"),
+        "locales": {
+          "pt-BR": () => import("../content/en-UK/A1-1/days/day_02/locales/pt-BR.json"),
+        },
+      },
       "day_01": {
         "dialogues": () => import("../content/en-UK/A1-1/days/day_01/dialogues.json"),
         "lesson": () => import("../content/en-UK/A1-1/days/day_01/lesson.json"),
