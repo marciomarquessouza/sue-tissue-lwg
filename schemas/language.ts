@@ -6,15 +6,21 @@ export const languageSchema = z.enum(SUPPORTED_LANGUAGES, "Invalid Language");
 
 export type Language = z.infer<typeof languageSchema>;
 
-export const PLAYER_LANGUAGES = ["en-UK", "pt-BR"] as const;
+export const PLAYER_LANGUAGES = [
+  "en-UK",
+  "pt-BR",
+] as const satisfies readonly Language[];
 
-export const PlayerLanguageSchema = z.enum(PLAYER_LANGUAGES);
+export const PlayerLanguageSchema = z.enum(PLAYER_LANGUAGES).readonly();
 
 export type PlayerLanguage = z.infer<typeof PlayerLanguageSchema>;
 
 export const DEFAULT_PLAYER_LANGUAGE: PlayerLanguage = "en-UK";
 
-export const LESSON_LANGUAGES = ["de-DE", "en-UK"] as const;
+export const LESSON_LANGUAGES = [
+  "de-DE",
+  "en-UK",
+] as const satisfies readonly Language[];
 
 export const LessonLanguageSchema = z.enum(LESSON_LANGUAGES);
 
